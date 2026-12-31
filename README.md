@@ -34,4 +34,8 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/urvish-55/leetcode/tree/master/0204-count-primes) |
+## String
+|  |
+| ------- |
+| [0434-number-of-segments-in-a-string](https://github.com/urvish-55/leetcode/tree/master/0434-number-of-segments-in-a-string) |
 <!---LeetCode Topics End-->
