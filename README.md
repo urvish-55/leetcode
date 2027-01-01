@@ -10,6 +10,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/urvish-55/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/urvish-55/leetcode/tree/master/0278-first-bad-version) |
 ## Math
 |  |
 | ------- |
@@ -38,4 +39,8 @@
 |  |
 | ------- |
 | [0434-number-of-segments-in-a-string](https://github.com/urvish-55/leetcode/tree/master/0434-number-of-segments-in-a-string) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/urvish-55/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
